@@ -1,0 +1,11 @@
+{
+  "flow" : {
+    "createdTimestamp" : 1795840352895,
+    "description" : "Ingestion des fichiers cars : validation, MySQL et Parquet",
+    "identifier" : "ingestion-cars",
+    "lastModifiedTimestamp" : 1795840352895,
+    "name" : "ingestion-cars",
+    "versionCount" : 0
+  },
+  "latest" : false
+}
